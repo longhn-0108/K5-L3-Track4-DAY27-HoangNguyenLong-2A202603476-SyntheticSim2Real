@@ -1,0 +1,45 @@
+{
+  "ok": false,
+  "checks": [
+    {
+      "check": "python",
+      "ok": false,
+      "hint": "Cần Python 3.11–3.13 (khuyến nghị 3.12)"
+    },
+    {
+      "check": "numpy==2.4.6",
+      "ok": false,
+      "hint": "đang có 2.3.4: chạy make setup"
+    },
+    {
+      "check": "matplotlib==3.11.2",
+      "ok": false,
+      "hint": "đang có 3.10.7: chạy make setup"
+    },
+    {
+      "check": "pytest==8.4.2",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "MSHV.txt",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "data/my_data hash",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "data/my_data khớp MSHV",
+      "ok": true,
+      "hint": ""
+    },
+    {
+      "check": "ghi results/",
+      "ok": true,
+      "hint": ""
+    }
+  ]
+}

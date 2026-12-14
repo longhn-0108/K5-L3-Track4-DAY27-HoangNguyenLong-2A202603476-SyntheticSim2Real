@@ -1,0 +1,91 @@
+{
+  "honest_split_metrics": {
+    "overall": {
+      "precision": 0.890323,
+      "recall": 0.901961,
+      "f1": 0.896104,
+      "count": 612
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.946524,
+        "recall": 0.983333,
+        "f1": 0.964578,
+        "count": 360
+      },
+      "day_occluded": {
+        "precision": 0.972973,
+        "recall": 1.0,
+        "f1": 0.986301,
+        "count": 72
+      },
+      "night_clear": {
+        "precision": 0.965517,
+        "recall": 0.933333,
+        "f1": 0.949153,
+        "count": 60
+      },
+      "night_rain": {
+        "precision": 0.614035,
+        "recall": 0.583333,
+        "f1": 0.598291,
+        "count": 120
+      }
+    },
+    "macro_recall": 0.875
+  },
+  "leaky_split_metrics": {
+    "overall": {
+      "precision": 0.976415,
+      "recall": 0.958333,
+      "f1": 0.96729,
+      "count": 432
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.986014,
+        "recall": 0.979167,
+        "f1": 0.982578,
+        "count": 288
+      },
+      "day_occluded": {
+        "precision": 0.965517,
+        "recall": 1.0,
+        "f1": 0.982456,
+        "count": 56
+      },
+      "night_clear": {
+        "precision": 0.952381,
+        "recall": 0.909091,
+        "f1": 0.930233,
+        "count": 44
+      },
+      "night_rain": {
+        "precision": 0.947368,
+        "recall": 0.818182,
+        "f1": 0.878049,
+        "count": 44
+      }
+    },
+    "macro_recall": 0.92661
+  },
+  "night_rain_optimism_gap": 0.234848,
+  "honest_leakage_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  },
+  "leaky_leakage_check": {
+    "shared_scene_count": 216,
+    "leaked_val_frames": 432,
+    "leaked_val_ratio": 1.0,
+    "has_leakage": true
+  },
+  "group_scene_split_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  }
+}
